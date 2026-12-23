@@ -28,11 +28,16 @@ I build small tools at the intersection of computer vision, robotics and everyda
 
 ### 🚀 featured projects
 
-<a href="https://github.com/kushi32/gesture-volume"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=gesture-volume&description=Control%20Windows%20volume%20by%20pinching%20your%20fingers&theme=catppuccin_mocha&hide_border=true" alt="Gesture Volume"></a>
-<a href="https://github.com/kushi32/hand-globe"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=hand-globe&description=Rotate%20and%20zoom%20a%203D%20globe%20with%20hand%20gestures&theme=catppuccin_mocha&hide_border=true" alt="Hand Globe"></a>
-
-<a href="https://github.com/kushi32/study-streak"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=study-streak&description=Terminal%20pomodoro%20timer%20with%20streak%20tracking&theme=catppuccin_mocha&hide_border=true" alt="Study Streak"></a>
-<a href="https://github.com/kushi32/water-plants"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=water-plants&description=Desktop%20app%20that%20reminds%20you%20to%20water%20plants&theme=catppuccin_mocha&hide_border=true" alt="Water My Plants"></a>
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/kushi32/gesture-volume"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=gesture-volume&description=Control%20Windows%20volume%20by%20pinching%20your%20fingers&theme=catppuccin_mocha&hide_border=true" alt="Gesture Volume"></a></td>
+<td width="50%"><a href="https://github.com/kushi32/hand-globe"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=hand-globe&description=Rotate%20and%20zoom%20a%203D%20globe%20with%20hand%20gestures&theme=catppuccin_mocha&hide_border=true" alt="Hand Globe"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/kushi32/study-streak"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=study-streak&description=Terminal%20pomodoro%20timer%20with%20streak%20tracking&theme=catppuccin_mocha&hide_border=true" alt="Study Streak"></a></td>
+<td width="50%"><a href="https://github.com/kushi32/water-plants"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=water-plants&description=Desktop%20app%20that%20reminds%20you%20to%20water%20plants&theme=catppuccin_mocha&hide_border=true" alt="Water My Plants"></a></td>
+</tr>
+</table>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
