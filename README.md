@@ -11,7 +11,7 @@
 ### 🌸 about me
 
 Robotics & Machine Intelligence undergrad at **NUS**, with minors in **Applied AI** and **Data Analytics**.
-I build small tools at the intersection of computer vision, robotics and everyday problems — and I learn by shipping.
+I build small tools at the intersection of computer vision, robotics and everyday problems.
 
 - 🔭 currently building: gesture-controlled interfaces
 - 🌱 currently learning: JavaScript · OpenCV · MediaPipe
