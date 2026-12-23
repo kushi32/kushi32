@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180">
+  <g fill="#cba6f7" opacity="0.35">
+    <circle cx="60" cy="158" r="3"/><circle cx="140" cy="158" r="3"/><circle cx="220" cy="158" r="3"/>
+    <circle cx="300" cy="158" r="3"/><circle cx="380" cy="158" r="3"/><circle cx="460" cy="158" r="3"/>
+    <circle cx="540" cy="158" r="3"/><circle cx="620" cy="158" r="3"/><circle cx="700" cy="158" r="3"/>
+  </g>
+  <g fill="#f5c2e7">
+    <path d="M120 30 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></path>
+    <path d="M660 24 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></path>
+    <path d="M420 16 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"><animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite"/></path>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="40 0; 660 0; 40 0" keyTimes="0;0.5;1" dur="14s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="0.5s" repeatCount="indefinite"/>
+      <g stroke="#89b4fa" stroke-width="7" stroke-linecap="round">
+        <line x1="38" y1="128" x2="30" y2="152"><animate attributeName="x2" values="24;44;24" dur="0.5s" repeatCount="indefinite"/></line>
+        <line x1="62" y1="128" x2="70" y2="152"><animate attributeName="x2" values="76;56;76" dur="0.5s" repeatCount="indefinite"/></line>
+      </g>
+      <g stroke="#cba6f7" stroke-width="7" stroke-linecap="round">
+        <line x1="18" y1="92" x2="6" y2="116"><animate attributeName="x2" values="2;16;2" dur="0.5s" repeatCount="indefinite"/></line>
+        <line x1="82" y1="92" x2="94" y2="116"><animate attributeName="x2" values="98;84;98" dur="0.5s" repeatCount="indefinite"/></line>
+      </g>
+      <rect x="16" y="78" width="68" height="54" rx="14" fill="#1e1e2e" stroke="#cba6f7" stroke-width="3"/>
+      <circle cx="50" cy="105" r="9" fill="#f5c2e7"><animate attributeName="opacity" values="1;0.4;1" dur="1.2s" repeatCount="indefinite"/></circle>
+      <rect x="10" y="26" width="80" height="52" rx="16" fill="#1e1e2e" stroke="#89b4fa" stroke-width="3"/>
+      <line x1="50" y1="26" x2="50" y2="12" stroke="#89b4fa" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="50" cy="9" r="6" fill="#f5c2e7"><animate attributeName="r" values="6;8;6" dur="1s" repeatCount="indefinite"/></circle>
+      <rect x="2" y="44" width="8" height="18" rx="4" fill="#89b4fa"/>
+      <rect x="90" y="44" width="8" height="18" rx="4" fill="#89b4fa"/>
+      <g fill="#a6e3a1">
+        <ellipse cx="34" cy="50" rx="6" ry="8"><animate attributeName="ry" values="8;8;1;8" keyTimes="0;0.92;0.96;1" dur="3s" repeatCount="indefinite"/></ellipse>
+        <ellipse cx="66" cy="50" rx="6" ry="8"><animate attributeName="ry" values="8;8;1;8" keyTimes="0;0.92;0.96;1" dur="3s" repeatCount="indefinite"/></ellipse>
+      </g>
+      <circle cx="24" cy="64" r="5" fill="#f5c2e7" opacity="0.7"/>
+      <circle cx="76" cy="64" r="5" fill="#f5c2e7" opacity="0.7"/>
+      <path d="M42 64 Q50 70 58 64" stroke="#cdd6f4" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
