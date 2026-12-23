@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/robot-dark.svg" width="100%" alt="Animated robot walking">
+<img src="assets/robot-dark.svg" width="62%" alt="Animated robot walking">
+
+<img src="https://raw.githubusercontent.com/kushi32/kushi32/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man contribution graph">
 
 
 </div>
