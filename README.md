@@ -29,9 +29,9 @@ I build small tools at the intersection of computer vision, robotics and everyda
 
 🌱 currently learning
 
-![OpenCV](https://img.shields.io/badge/OpenCV-45475a?style=flat-square&logo=opencv&logoColor=a6e3a1)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-45475a?style=flat-square&logo=google&logoColor=f5c2e7)
-![JavaScript](https://img.shields.io/badge/JavaScript-45475a?style=flat-square&logo=javascript&logoColor=f9e2af)
+![OpenCV](https://img.shields.io/badge/OpenCV-a6e3a1?style=for-the-badge&logo=opencv&logoColor=1e1e2e)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-f5c2e7?style=for-the-badge&logo=google&logoColor=1e1e2e)
+![JavaScript](https://img.shields.io/badge/JavaScript-f9e2af?style=for-the-badge&logo=javascript&logoColor=1e1e2e)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
