@@ -2,8 +2,6 @@
 
 <img src="assets/robot.svg" width="100%" alt="Animated robot walking">
 
-### hi, i'm Kushitha 🌸
-
 *robotics · computer vision · building in public*
 
 ✦ ─────────────── ✦ ─────────────── ✦
