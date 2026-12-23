@@ -28,11 +28,11 @@ I build small tools at the intersection of computer vision, robotics and everyda
 
 ### 🚀 featured projects
 
-<a href="https://github.com/kushi32/gesture-volume"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=gesture-volume&theme=catppuccin_mocha&hide_border=true" alt="Gesture Volume"></a>
-<a href="https://github.com/kushi32/hand-globe"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=hand-globe&theme=catppuccin_mocha&hide_border=true" alt="Hand Globe"></a>
+<a href="https://github.com/kushi32/gesture-volume"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=gesture-volume&description=Pinch%20fingers%20to%20control%20volume&theme=catppuccin_mocha&hide_border=true" alt="Gesture Volume"></a>
+<a href="https://github.com/kushi32/hand-globe"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=hand-globe&description=Hand%20gestures%20rotate%20a%203D%20globe&theme=catppuccin_mocha&hide_border=true" alt="Hand Globe"></a>
 
-<a href="https://github.com/kushi32/study-streak"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=study-streak&theme=catppuccin_mocha&hide_border=true" alt="Study Streak"></a>
-<a href="https://github.com/kushi32/water-plants"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=water-plants&theme=catppuccin_mocha&hide_border=true" alt="Water My Plants"></a>
+<a href="https://github.com/kushi32/study-streak"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=study-streak&description=Pomodoro%20timer%20%2B%20study%20streaks&theme=catppuccin_mocha&hide_border=true" alt="Study Streak"></a>
+<a href="https://github.com/kushi32/water-plants"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=water-plants&description=Reminds%20you%20to%20water%20plants&theme=catppuccin_mocha&hide_border=true" alt="Water My Plants"></a>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
