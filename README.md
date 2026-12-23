@@ -1,14 +1,14 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Kushitha&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Robotics%20%26%20Machine%20Intelligence%20%40%20NUS&descAlignY=58&descSize=18)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0f2027%2C50%3A203a43%2C100%3A2c5364&height=200&section=header&text=Kushitha&fontSize=60&fontColor=ffffff" width="100%">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=560&lines=Building+computer+vision+tools;Applied+AI+%2B+Data+Analytics+minors;One+small+commit+a+day)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=560&lines=Building+computer+vision+tools;Applied+AI+%2B+Data+Analytics+minors;One+small+commit+a+day" alt="Typing SVG">
 
 </div>
 
 ## 🤖 About me
 
-Robotics & Machine Intelligence undergrad at **NUS**, with minors in **Applied AI** and **Data Analytics**. I build small tools at the intersection of computer vision, robotics and everyday problems.
+Robotics & Machine Intelligence undergrad at **NUS**, with minors in **Applied AI** and **Data Analytics**. I build small tools at the intersection of computer vision, robotics and everyday problems — and I learn by shipping.
 
 ## 🚀 Projects
 
@@ -23,7 +23,9 @@ Robotics & Machine Intelligence undergrad at **NUS**, with minors in **Applied A
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=python,js,cpp,opencv,threejs,electron,git,github&theme=dark)
+![Skills](https://skillicons.dev/icons?i=python,git,github&theme=dark)
+
+Currently learning: JavaScript · OpenCV · MediaPipe
 
 </div>
 
@@ -48,6 +50,6 @@ Robotics & Machine Intelligence undergrad at **NUS**, with minors in **Applied A
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A2c5364%2C50%3A203a43%2C100%3A0f2027&height=100&section=footer" width="100%">
 
 </div>
