@@ -23,6 +23,15 @@ I build small tools at the intersection of computer vision, robotics and everyda
 ![Python](https://img.shields.io/badge/Python-cba6f7?style=for-the-badge&logo=python&logoColor=1e1e2e)
 ![Git](https://img.shields.io/badge/Git-f5c2e7?style=for-the-badge&logo=git&logoColor=1e1e2e)
 ![GitHub](https://img.shields.io/badge/GitHub-89b4fa?style=for-the-badge&logo=github&logoColor=1e1e2e)
+![VS Code](https://img.shields.io/badge/VS_Code-a6e3a1?style=for-the-badge&logo=visualstudiocode&logoColor=1e1e2e)
+![Windows](https://img.shields.io/badge/Windows-f9e2af?style=for-the-badge&logo=windows&logoColor=1e1e2e)
+![Markdown](https://img.shields.io/badge/Markdown-fab387?style=for-the-badge&logo=markdown&logoColor=1e1e2e)
+
+🌱 currently learning
+
+![OpenCV](https://img.shields.io/badge/OpenCV-45475a?style=flat-square&logo=opencv&logoColor=a6e3a1)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-45475a?style=flat-square&logo=google&logoColor=f5c2e7)
+![JavaScript](https://img.shields.io/badge/JavaScript-45475a?style=flat-square&logo=javascript&logoColor=f9e2af)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
