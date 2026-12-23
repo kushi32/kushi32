@@ -2,9 +2,6 @@
 
 <img src="assets/robot.svg" width="100%" alt="Animated robot walking">
 
-*robotics · computer vision · building in public*
-
-✦ ─────────────── ✦ ─────────────── ✦
 
 </div>
 
@@ -19,15 +16,15 @@ I build small tools at the intersection of computer vision, robotics and everyda
 
 <div align="center">
 
-✦ ─────────────── ✦ ─────────────── ✦
+<img src="assets/divider.svg" width="100%" alt="">
 
 ### 🛠️ tech i actually use
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-cba6f7?style=for-the-badge&logo=python&logoColor=1e1e2e)
+![Git](https://img.shields.io/badge/Git-f5c2e7?style=for-the-badge&logo=git&logoColor=1e1e2e)
+![GitHub](https://img.shields.io/badge/GitHub-89b4fa?style=for-the-badge&logo=github&logoColor=1e1e2e)
 
-✦ ─────────────── ✦ ─────────────── ✦
+<img src="assets/divider.svg" width="100%" alt="">
 
 ### 🚀 featured projects
 
@@ -37,7 +34,7 @@ I build small tools at the intersection of computer vision, robotics and everyda
 <a href="https://github.com/kushi32/study-streak"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=study-streak&theme=catppuccin_mocha&hide_border=true" alt="Study Streak"></a>
 <a href="https://github.com/kushi32/water-plants"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=water-plants&theme=catppuccin_mocha&hide_border=true" alt="Water My Plants"></a>
 
-✦ ─────────────── ✦ ─────────────── ✦
+<img src="assets/divider.svg" width="100%" alt="">
 
 ### 📊 my github in numbers
 
@@ -48,12 +45,12 @@ I build small tools at the intersection of computer vision, robotics and everyda
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=kushi32&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph">
 
-✦ ─────────────── ✦ ─────────────── ✦
+<img src="assets/divider.svg" width="100%" alt="">
 
 ### 🐍 contribution snake
 
 <img src="https://raw.githubusercontent.com/kushi32/kushi32/output/github-contribution-grid-snake-dark.svg" alt="Snake animation">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3Af5c2e7%2C50%3Acba6f7%2C100%3A89b4fa&height=110&section=footer" width="100%">
+<img src="assets/divider.svg" width="100%" alt="">
 
 </div>

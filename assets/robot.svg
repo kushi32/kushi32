@@ -1,83 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1e1e2e"/>
-      <stop offset="0.55" stop-color="#30243d"/>
-      <stop offset="1" stop-color="#243447"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2340"/>
+      <stop offset="0.6" stop-color="#4a3358"/>
+      <stop offset="1" stop-color="#7a4a63"/>
     </linearGradient>
-    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#45475a"/>
-      <stop offset="1" stop-color="#313244"/>
-    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f5c2e7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f5c2e7" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="800" height="220" rx="24" fill="url(#sky)"/>
-  <!-- moon -->
-  <circle cx="716" cy="46" r="22" fill="#f9e2af"/>
-  <circle cx="706" cy="40" r="19" fill="#2a2438"/>
-  <!-- stars -->
-  <g fill="#cdd6f4">
-    <circle cx="70" cy="36" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
-    <circle cx="180" cy="58" r="1.6"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></circle>
-    <circle cx="310" cy="30" r="2"><animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/></circle>
-    <circle cx="470" cy="48" r="1.6"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></circle>
-    <circle cx="590" cy="28" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
-    <path d="M400 70 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5z" fill="#f5c2e7"><animate attributeName="opacity" values="1;0.25;1" dur="1.9s" repeatCount="indefinite"/></path>
-    <path d="M130 92 l2 5.5 5.5 2 -5.5 2 -2 5.5 -2 -5.5 -5.5 -2 5.5 -2z" fill="#89b4fa"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.3s" repeatCount="indefinite"/></path>
+  <rect width="800" height="240" rx="28" fill="url(#sky)"/>
+  <circle cx="690" cy="58" r="70" fill="url(#glow)"/>
+  <circle cx="690" cy="58" r="26" fill="#f9e2af"/>
+  <circle cx="678" cy="50" r="23" fill="#3a2b4d"/>
+  <!-- stars + sparkles -->
+  <g>
+    <circle cx="80" cy="42" r="2.2" fill="#fff"><animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="210" cy="70" r="1.8" fill="#f5c2e7"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="350" cy="36" r="2.2" fill="#fff"><animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="60" r="1.8" fill="#89b4fa"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></circle>
+    <path d="M150 110 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#f5c2e7"><animate attributeName="opacity" values="1;0.25;1" dur="1.9s" repeatCount="indefinite"/></path>
+    <path d="M600 116 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5z" fill="#cba6f7"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.3s" repeatCount="indefinite"/></path>
+    <path d="M440 96 l2 5.5 5.5 2 -5.5 2 -2 5.5 -2 -5.5 -5.5 -2 5.5 -2z" fill="#f9e2af"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></path>
   </g>
-  <!-- drifting clouds -->
-  <g fill="#cba6f7" opacity="0.18">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="-40 0; 60 0; -40 0" dur="24s" repeatCount="indefinite"/>
-      <ellipse cx="150" cy="52" rx="46" ry="14"/><ellipse cx="182" cy="44" rx="32" ry="12"/>
-    </g>
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="40 0; -50 0; 40 0" dur="30s" repeatCount="indefinite"/>
-      <ellipse cx="560" cy="72" rx="52" ry="15"/><ellipse cx="596" cy="63" rx="34" ry="12"/>
-    </g>
+  <!-- fluffy clouds -->
+  <g fill="#f5c2e7" opacity="0.22">
+    <g><animateTransform attributeName="transform" type="translate" values="-30 0; 50 0; -30 0" dur="26s" repeatCount="indefinite"/>
+      <ellipse cx="170" cy="64" rx="52" ry="16"/><ellipse cx="205" cy="54" rx="36" ry="14"/><ellipse cx="138" cy="56" rx="30" ry="12"/></g>
+    <g><animateTransform attributeName="transform" type="translate" values="40 0; -40 0; 40 0" dur="32s" repeatCount="indefinite"/>
+      <ellipse cx="540" cy="88" rx="56" ry="17"/><ellipse cx="578" cy="78" rx="38" ry="14"/></g>
   </g>
   <!-- hills -->
-  <path d="M0 178 Q160 138 340 172 T800 166 V220 H0 Z" fill="url(#hill)" opacity="0.75"/>
-  <path d="M0 196 Q220 168 440 192 T800 190 V220 H0 Z" fill="#313244"/>
-  <!-- flowers -->
-  <g>
-    <g transform="translate(90 198)"><line x1="0" y1="0" x2="0" y2="-12" stroke="#a6e3a1" stroke-width="2.5"/><circle cx="0" cy="-16" r="5" fill="#f5c2e7"/><circle cx="0" cy="-16" r="2" fill="#f9e2af"/></g>
-    <g transform="translate(250 206)"><line x1="0" y1="0" x2="0" y2="-11" stroke="#a6e3a1" stroke-width="2.5"/><circle cx="0" cy="-15" r="4.5" fill="#89b4fa"/><circle cx="0" cy="-15" r="1.8" fill="#f9e2af"/></g>
-    <g transform="translate(520 202)"><line x1="0" y1="0" x2="0" y2="-12" stroke="#a6e3a1" stroke-width="2.5"/><circle cx="0" cy="-16" r="5" fill="#cba6f7"/><circle cx="0" cy="-16" r="2" fill="#f9e2af"/></g>
-    <g transform="translate(690 208)"><line x1="0" y1="0" x2="0" y2="-11" stroke="#a6e3a1" stroke-width="2.5"/><circle cx="0" cy="-15" r="4.5" fill="#f5c2e7"/><circle cx="0" cy="-15" r="1.8" fill="#f9e2af"/></g>
+  <path d="M0 192 Q180 150 380 186 T800 180 V240 H0 Z" fill="#4a3a5c" opacity="0.85"/>
+  <path d="M0 212 Q240 184 480 208 T800 206 V240 H0 Z" fill="#382c49"/>
+  <!-- flowers + grass tufts -->
+  <g stroke-linecap="round">
+    <g transform="translate(96 216)"><path d="M0 0 q-2 -10 -6 -14 M0 0 q0 -12 2 -16 M0 0 q3 -9 8 -12" stroke="#a6e3a1" stroke-width="2.5" fill="none"/><circle cx="2" cy="-20" r="5" fill="#f5c2e7"/><circle cx="2" cy="-20" r="2" fill="#f9e2af"/></g>
+    <g transform="translate(286 226)"><path d="M0 0 q-2 -9 -6 -12 M0 0 q1 -11 4 -14" stroke="#a6e3a1" stroke-width="2.5" fill="none"/><circle cx="4" cy="-18" r="4.5" fill="#89b4fa"/><circle cx="4" cy="-18" r="1.8" fill="#fff"/></g>
+    <g transform="translate(560 220)"><path d="M0 0 q-2 -10 -6 -14 M0 0 q0 -12 2 -16 M0 0 q3 -9 8 -12" stroke="#a6e3a1" stroke-width="2.5" fill="none"/><circle cx="2" cy="-20" r="5" fill="#cba6f7"/><circle cx="2" cy="-20" r="2" fill="#f9e2af"/></g>
+    <g transform="translate(716 228)"><path d="M0 0 q-2 -9 -6 -12 M0 0 q1 -11 4 -14" stroke="#a6e3a1" stroke-width="2.5" fill="none"/><circle cx="4" cy="-18" r="4.5" fill="#f38ba8"/><circle cx="4" cy="-18" r="1.8" fill="#fff"/></g>
   </g>
-  <!-- robot -->
+  <!-- robot + cat companion -->
   <g>
-    <animateTransform attributeName="transform" type="translate" values="50 34; 640 34; 50 34" keyTimes="0;0.5;1" dur="16s" repeatCount="indefinite"/>
-    <ellipse cx="50" cy="164" rx="34" ry="6" fill="#11111b" opacity="0.45"/>
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="0.5s" repeatCount="indefinite"/>
-      <g stroke="#89b4fa" stroke-width="7" stroke-linecap="round">
-        <line x1="38" y1="128" x2="30" y2="152"><animate attributeName="x2" values="24;44;24" dur="0.5s" repeatCount="indefinite"/></line>
-        <line x1="62" y1="128" x2="70" y2="152"><animate attributeName="x2" values="76;56;76" dur="0.5s" repeatCount="indefinite"/></line>
-      </g>
-      <g stroke="#cba6f7" stroke-width="7" stroke-linecap="round">
-        <line x1="18" y1="92" x2="6" y2="116"><animate attributeName="x2" values="2;16;2" dur="0.5s" repeatCount="indefinite"/></line>
-        <line x1="82" y1="92" x2="94" y2="116"><animate attributeName="x2" values="98;84;98" dur="0.5s" repeatCount="indefinite"/></line>
-      </g>
-      <rect x="16" y="78" width="68" height="54" rx="14" fill="#1e1e2e" stroke="#cba6f7" stroke-width="3"/>
-      <circle cx="50" cy="105" r="9" fill="#f5c2e7"><animate attributeName="opacity" values="1;0.4;1" dur="1.2s" repeatCount="indefinite"/></circle>
-      <!-- scarf -->
-      <path d="M22 80 Q50 92 78 80 L78 90 Q50 102 22 90 Z" fill="#f38ba8"/>
-      <path d="M70 88 q14 4 12 18 l-10 -2 q0 -10 -2 -16z" fill="#f38ba8">
-        <animateTransform attributeName="transform" type="rotate" values="-4 70 88; 6 70 88; -4 70 88" dur="0.5s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="60 42; 590 42; 60 42" keyTimes="0;0.5;1" dur="18s" repeatCount="indefinite"/>
+    <ellipse cx="58" cy="176" rx="46" ry="7" fill="#1a1426" opacity="0.5"/>
+    <!-- cat -->
+    <g transform="translate(112 128)">
+      <animateTransform attributeName="transform" type="translate" values="112 128; 112 122; 112 128" dur="0.5s" repeatCount="indefinite"/>
+      <path d="M34 26 q18 -4 14 -22" stroke="#f2cdcd" stroke-width="6" fill="none" stroke-linecap="round">
+        <animate attributeName="d" values="M34 26 q18 -4 14 -22; M34 26 q20 2 20 -16; M34 26 q18 -4 14 -22" dur="1s" repeatCount="indefinite"/>
       </path>
-      <rect x="10" y="26" width="80" height="52" rx="16" fill="#1e1e2e" stroke="#89b4fa" stroke-width="3"/>
-      <line x1="50" y1="26" x2="50" y2="12" stroke="#89b4fa" stroke-width="4" stroke-linecap="round"/>
-      <circle cx="50" cy="9" r="6" fill="#f5c2e7"><animate attributeName="r" values="6;8;6" dur="1s" repeatCount="indefinite"/></circle>
-      <rect x="2" y="44" width="8" height="18" rx="4" fill="#89b4fa"/>
-      <rect x="90" y="44" width="8" height="18" rx="4" fill="#89b4fa"/>
-      <g fill="#a6e3a1">
-        <ellipse cx="34" cy="50" rx="6" ry="8"><animate attributeName="ry" values="8;8;1;8" keyTimes="0;0.92;0.96;1" dur="3s" repeatCount="indefinite"/></ellipse>
-        <ellipse cx="66" cy="50" rx="6" ry="8"><animate attributeName="ry" values="8;8;1;8" keyTimes="0;0.92;0.96;1" dur="3s" repeatCount="indefinite"/></ellipse>
+      <ellipse cx="18" cy="32" rx="20" ry="13" fill="#f2cdcd"/>
+      <circle cx="0" cy="22" r="13" fill="#f2cdcd"/>
+      <path d="M-10 14 l-3 -10 9 5z M8 12 l4 -9 6 8z" fill="#f2cdcd"/>
+      <circle cx="-4" cy="22" r="2" fill="#1e1e2e"/><circle cx="6" cy="22" r="2" fill="#1e1e2e"/>
+      <circle cx="-9" cy="27" r="3" fill="#f5c2e7" opacity="0.8"/><circle cx="11" cy="27" r="3" fill="#f5c2e7" opacity="0.8"/>
+      <g stroke="#f2cdcd" stroke-width="5" stroke-linecap="round">
+        <line x1="6" y1="42" x2="2" y2="52"><animate attributeName="x2" values="-2;8;-2" dur="0.5s" repeatCount="indefinite"/></line>
+        <line x1="28" y1="42" x2="32" y2="52"><animate attributeName="x2" values="36;26;36" dur="0.5s" repeatCount="indefinite"/></line>
       </g>
-      <circle cx="24" cy="64" r="5" fill="#f5c2e7" opacity="0.7"/>
-      <circle cx="76" cy="64" r="5" fill="#f5c2e7" opacity="0.7"/>
-      <path d="M42 64 Q50 70 58 64" stroke="#cdd6f4" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- robot -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="0.5s" repeatCount="indefinite"/>
+      <g stroke="#89b4fa" stroke-width="8" stroke-linecap="round">
+        <line x1="40" y1="134" x2="32" y2="160"><animate attributeName="x2" values="24;46;24" dur="0.5s" repeatCount="indefinite"/></line>
+        <line x1="68" y1="134" x2="76" y2="160"><animate attributeName="x2" values="84;62;84" dur="0.5s" repeatCount="indefinite"/></line>
+      </g>
+      <!-- left arm swinging, right arm holding flower -->
+      <line x1="16" y1="98" x2="2" y2="124" stroke="#cba6f7" stroke-width="8" stroke-linecap="round">
+        <animate attributeName="x2" values="-4;12;-4" dur="0.5s" repeatCount="indefinite"/>
+      </line>
+      <line x1="92" y1="98" x2="108" y2="84" stroke="#cba6f7" stroke-width="8" stroke-linecap="round"/>
+      <g transform="translate(112 76)">
+        <line x1="0" y1="8" x2="2" y2="-8" stroke="#a6e3a1" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#f5c2e7"><circle cx="2" cy="-16" r="5"/><circle cx="-4" cy="-11" r="5"/><circle cx="8" cy="-11" r="5"/><circle cx="-2" cy="-5" r="5"/><circle cx="7" cy="-5" r="5"/></g>
+        <circle cx="2" cy="-11" r="3.5" fill="#f9e2af"/>
+      </g>
+      <!-- round body -->
+      <rect x="14" y="82" width="80" height="58" rx="24" fill="#fff5f7" stroke="#f5c2e7" stroke-width="3"/>
+      <path d="M54 122 c-10 -12 -26 -4 -26 6 c0 9 12 14 26 24 c14 -10 26 -15 26 -24 c0 -10 -16 -18 -26 -6z" fill="#f38ba8" transform="translate(0 -26) scale(0.72) translate(21 48)">
+        <animate attributeName="opacity" values="1;0.55;1" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+      <!-- big round head -->
+      <rect x="4" y="18" width="100" height="68" rx="30" fill="#fff5f7" stroke="#89b4fa" stroke-width="3"/>
+      <!-- bow -->
+      <g transform="translate(88 16)">
+        <path d="M0 0 L-16 -9 Q-20 0 -16 9 Z" fill="#f38ba8"/>
+        <path d="M0 0 L16 -9 Q20 0 16 9 Z" fill="#f38ba8"/>
+        <circle cx="0" cy="0" r="5" fill="#f5c2e7"/>
+      </g>
+      <!-- antenna heart -->
+      <line x1="38" y1="18" x2="38" y2="4" stroke="#89b4fa" stroke-width="4" stroke-linecap="round"/>
+      <path d="M38 2 c-3 -5 -11 -2 -11 3 c0 4 5 6 11 11 c6 -5 11 -7 11 -11 c0 -5 -8 -8 -11 -3z" fill="#f38ba8" transform="translate(0 -6)"/>
+      <!-- ears -->
+      <rect x="-4" y="42" width="9" height="22" rx="4.5" fill="#89b4fa"/>
+      <rect x="103" y="42" width="9" height="22" rx="4.5" fill="#89b4fa"/>
+      <!-- face screen -->
+      <rect x="16" y="30" width="76" height="44" rx="20" fill="#1e1e2e"/>
+      <g fill="#a6e3a1">
+        <ellipse cx="38" cy="50" rx="6" ry="9"><animate attributeName="ry" values="9;9;1;9" keyTimes="0;0.92;0.96;1" dur="3s" repeatCount="indefinite"/></ellipse>
+        <ellipse cx="70" cy="50" rx="6" ry="9"><animate attributeName="ry" values="9;9;1;9" keyTimes="0;0.92;0.96;1" dur="3s" repeatCount="indefinite"/></ellipse>
+      </g>
+      <circle cx="27" cy="63" r="5.5" fill="#f5c2e7" opacity="0.85"/>
+      <circle cx="81" cy="63" r="5.5" fill="#f5c2e7" opacity="0.85"/>
+      <path d="M48 62 Q54 68 60 62" stroke="#cdd6f4" stroke-width="3" fill="none" stroke-linecap="round"/>
     </g>
   </g>
 </svg>
