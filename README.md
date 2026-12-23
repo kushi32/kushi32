@@ -43,7 +43,6 @@ I build small tools at the intersection of computer vision, robotics and everyda
 
 <img src="https://streak-stats.demolab.com?user=kushi32&theme=catppuccin-mocha&hide_border=true" alt="Contribution streak">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kushi32&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
