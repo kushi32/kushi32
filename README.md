@@ -8,7 +8,7 @@
 
 ## 🤖 About me
 
-Robotics & Machine Intelligence undergrad at **NUS**, with minors in **Applied AI** and **Data Analytics**. I build small tools at the intersection of computer vision, robotics and everyday problems — and I learn by shipping.
+Robotics & Machine Intelligence undergrad at **NUS**, with minors in **Applied AI** and **Data Analytics**. I build small tools at the intersection of computer vision, robotics and everyday problems.
 
 ## 🚀 Projects
 
