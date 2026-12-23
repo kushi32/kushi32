@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/robot.svg" width="100%" alt="Animated robot walking">
+<img src="assets/robot-dark.svg" width="100%" alt="Animated robot walking">
 
 
 </div>
