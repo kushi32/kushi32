@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A89b4fa%2C50%3Acba6f7%2C100%3Af5c2e7&height=220&section=header&text=Kushitha&fontSize=64&fontColor=1e1e2e&fontAlignY=36&desc=robotics%20%C2%B7%20computer%20vision%20%C2%B7%20building%20in%20public&descAlignY=56&descSize=16" width="100%">
+# hi, i'm Kushitha 🌸
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=CBA6F7&center=true&vCenter=true&width=560&lines=Robotics+%26+Machine+Intelligence+%40+NUS;Teaching+computers+to+see;One+small+commit+a+day+%E2%9C%A6" alt="Typing SVG">
+*robotics · computer vision · building in public*
 
 ✦ ─────────────── ✦ ─────────────── ✦
 
