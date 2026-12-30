@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox="0 0 495 195">
+<rect width="495" height="195" rx="8" fill="#1e1e2e"/>
+<text x="25" y="38" font-family="Segoe UI, Arial" font-size="18" font-weight="600" fill="#89dceb">kushi32's GitHub Stats</text>
+<g font-family="Segoe UI, Arial" font-size="14" fill="#cdd6f4">
+<text x="25" y="72">⭐ Total Stars Earned:</text><text x="330" y="72" font-weight="700">1</text>
+<text x="25" y="102">⏰ Total Commits:</text><text x="330" y="102" font-weight="700">247</text>
+<text x="25" y="132">🔀 Total PRs:</text><text x="330" y="132" font-weight="700">8</text>
+<text x="25" y="162">🐛 Total Issues:</text><text x="330" y="162" font-weight="700">0</text>
+</g>
+<circle cx="425" cy="105" r="42" fill="none" stroke="#45475a" stroke-width="7"/>
+<circle cx="425" cy="105" r="42" fill="none" stroke="#cba6f7" stroke-width="7" stroke-dasharray="180 264" transform="rotate(-90 425 105)"/>
+<text x="425" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="26" font-weight="700" fill="#cba6f7">B+</text>
+</svg>

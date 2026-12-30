@@ -38,17 +38,17 @@ I build small tools at the intersection of computer vision, robotics and everyda
 
 ### 🚀 featured projects
 
-<a href="https://github.com/kushi32/gesture-volume"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=gesture-volume&description=Pinch%20fingers%20to%20control%20volume&theme=catppuccin_mocha&hide_border=true" alt="Gesture Volume"></a>
-<a href="https://github.com/kushi32/hand-globe"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=hand-globe&description=Hand%20gestures%20rotate%20a%203D%20globe&theme=catppuccin_mocha&hide_border=true" alt="Hand Globe"></a>
+<a href="https://github.com/kushi32/gesture-volume"><img src="assets/card-gesture-volume.svg" alt="Gesture Volume"></a>
+<a href="https://github.com/kushi32/hand-globe"><img src="assets/card-hand-globe.svg" alt="Hand Globe"></a>
 
-<a href="https://github.com/kushi32/study-streak"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=study-streak&description=Pomodoro%20timer%20%2B%20study%20streaks&theme=catppuccin_mocha&hide_border=true" alt="Study Streak"></a>
-<a href="https://github.com/kushi32/water-plants"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kushi32&repo=water-plants&description=Reminds%20you%20to%20water%20plants&theme=catppuccin_mocha&hide_border=true" alt="Water My Plants"></a>
+<a href="https://github.com/kushi32/study-streak"><img src="assets/card-study-streak.svg" alt="Study Streak"></a>
+<a href="https://github.com/kushi32/water-plants"><img src="assets/card-water-plants.svg" alt="Water My Plants"></a>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ### 📊 my github in numbers
 
-<img src="https://github-readme-stats.vercel.app/api?username=kushi32&show_icons=true&theme=catppuccin_mocha&hide_border=true" alt="GitHub stats">
+<img src="assets/github-stats.svg" alt="GitHub stats">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushi32&layout=compact&theme=catppuccin_mocha&hide_border=true" alt="Top languages">
 
 <img src="https://streak-stats.demolab.com?user=kushi32&theme=catppuccin-mocha&hide_border=true" alt="Contribution streak">
