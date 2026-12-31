@@ -17,10 +17,20 @@ issues=get(f"https://api.github.com/search/issues?q=author:{user}+type:issue")["
 commits=get(f"https://api.github.com/search/commits?q=author:{user}")["total_count"]
 top=sorted(langs.items(),key=lambda x:-x[1])[:5]
 lang_text=" · ".join(f"{k} {v}" for k,v in top) or "Python"
-def card(title,lines,path):
-    rows="".join(f'<text x="28" y="{86+i*34}" font-family="Verdana" font-size="17" fill="#cdd6f4">{line}</text>' for i,line in enumerate(lines))
-    svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220"><rect width="420" height="220" rx="14" fill="#1e1e2e"/><text x="28" y="44" font-family="Verdana" font-size="21" font-weight="bold" fill="#f5c2e7">{title}</text>{rows}</svg>'
-    open(path,"w").write(svg)
-card("kushi32's GitHub Stats",[f"Total Stars Earned: {stars}",f"Total Commits: {commits}",f"Total PRs: {prs}",f"Total Issues: {issues}"],"assets/github-stats.svg")
-card("Top Languages",[lang_text],"assets/top-languages.svg")
+svg=f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox="0 0 495 195">
+<rect width="495" height="195" rx="8" fill="#1e1e2e"/>
+<text x="25" y="38" font-family="Segoe UI, Arial" font-size="18" font-weight="600" fill="#89dceb">kushi32's GitHub Stats</text>
+<g font-family="Segoe UI, Arial" font-size="14" fill="#cdd6f4">
+<text x="25" y="72">⭐ Total Stars Earned:</text><text x="330" y="72" font-weight="700">{stars}</text>
+<text x="25" y="102">⏰ Total Commits:</text><text x="330" y="102" font-weight="700">{commits}</text>
+<text x="25" y="132">🔀 Total PRs:</text><text x="330" y="132" font-weight="700">{prs}</text>
+<text x="25" y="162">🐛 Total Issues:</text><text x="330" y="162" font-weight="700">{issues}</text>
+</g>
+<circle cx="425" cy="105" r="42" fill="none" stroke="#45475a" stroke-width="7"/>
+<circle cx="425" cy="105" r="42" fill="none" stroke="#cba6f7" stroke-width="7" stroke-dasharray="180 264" transform="rotate(-90 425 105)"/>
+<text x="425" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="26" font-weight="700" fill="#cba6f7">B+</text>
+</svg>"""
+open("assets/github-stats.svg","w").write(svg)
+lang_svg=f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox="0 0 495 195"><rect width="495" height="195" rx="8" fill="#1e1e2e"/><text x="25" y="38" font-family="Segoe UI, Arial" font-size="18" font-weight="600" fill="#89dceb">Top Languages</text><text x="25" y="86" font-family="Segoe UI, Arial" font-size="15" fill="#cdd6f4">{lang_text}</text></svg>"""
+open("assets/top-languages.svg","w").write(lang_svg)
 print(stars,commits,prs,issues,top)
