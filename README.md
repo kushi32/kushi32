@@ -49,7 +49,7 @@ I build small tools at the intersection of computer vision, robotics and everyda
 ### 📊 my github in numbers
 
 <img src="assets/github-stats.svg" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushi32&layout=compact&theme=catppuccin_mocha&hide_border=true" alt="Top languages">
+<img src="assets/top-languages.svg" alt="Top languages">
 
 <img src="https://streak-stats.demolab.com?user=kushi32&theme=catppuccin-mocha&hide_border=true" alt="Contribution streak">
 
