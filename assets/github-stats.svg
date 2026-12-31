@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220"><rect width="420" height="220" rx="14" fill="#1e1e2e"/><text x="28" y="44" font-family="Verdana" font-size="21" font-weight="bold" fill="#f5c2e7">kushi32's GitHub Stats</text><text x="28" y="86" font-family="Verdana" font-size="17" fill="#cdd6f4">Total Stars Earned: 2</text><text x="28" y="120" font-family="Verdana" font-size="17" fill="#cdd6f4">Total Commits: 173</text><text x="28" y="154" font-family="Verdana" font-size="17" fill="#cdd6f4">Total PRs: 19</text><text x="28" y="188" font-family="Verdana" font-size="17" fill="#cdd6f4">Total Issues: 3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox="0 0 495 195">
+<rect width="495" height="195" rx="8" fill="#1e1e2e"/>
+<text x="25" y="38" font-family="Segoe UI, Arial" font-size="18" font-weight="600" fill="#89dceb">kushi32's GitHub Stats</text>
+<g font-family="Segoe UI, Arial" font-size="14" fill="#cdd6f4">
+<text x="25" y="72">⭐ Total Stars Earned:</text><text x="330" y="72" font-weight="700">2</text>
+<text x="25" y="102">⏰ Total Commits:</text><text x="330" y="102" font-weight="700">173</text>
+<text x="25" y="132">🔀 Total PRs:</text><text x="330" y="132" font-weight="700">19</text>
+<text x="25" y="162">🐛 Total Issues:</text><text x="330" y="162" font-weight="700">3</text>
+</g>
+<circle cx="425" cy="105" r="42" fill="none" stroke="#45475a" stroke-width="7"/>
+<circle cx="425" cy="105" r="42" fill="none" stroke="#cba6f7" stroke-width="7" stroke-dasharray="180 264" transform="rotate(-90 425 105)"/>
+<text x="425" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="26" font-weight="700" fill="#cba6f7">B+</text>
+</svg>
