@@ -31,6 +31,13 @@ svg=f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox
 <text x="425" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="26" font-weight="700" fill="#cba6f7">B+</text>
 </svg>"""
 open("assets/github-stats.svg","w").write(svg)
-lang_svg=f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox="0 0 495 195"><rect width="495" height="195" rx="8" fill="#1e1e2e"/><text x="25" y="38" font-family="Segoe UI, Arial" font-size="18" font-weight="600" fill="#89dceb">Top Languages</text><text x="25" y="86" font-family="Segoe UI, Arial" font-size="15" fill="#cdd6f4">{lang_text}</text></svg>"""
+total_lang=sum(v for k,v in top) or 1
+colors={"Python":"#3572A5","HTML":"#e34c26","JavaScript":"#f1e05a","TypeScript":"#3178c6","CSS":"#563d7c"}
+bars=""; x=25
+for k,v in top:
+    w=445*v/total_lang
+    bars+=f'<rect x="{x}" y="64" width="{w}" height="10" fill="{colors.get(k,"#89dceb")}"/>'; x+=w
+labels="".join(f'<circle cx="{32+(i%2)*220}" cy="{102+(i//2)*34}" r="6" fill="{colors.get(k,"#89dceb")}"/><text x="{46+(i%2)*220}" y="{107+(i//2)*34}" font-family="Segoe UI, Arial" font-size="14" fill="#cdd6f4">{k} {v/total_lang*100:.1f}%</text>' for i,(k,v) in enumerate(top))
+lang_svg=f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox="0 0 495 195"><rect width="495" height="195" rx="8" fill="#1e1e2e"/><text x="25" y="38" font-family="Segoe UI, Arial" font-size="18" font-weight="600" fill="#89dceb">Top Languages</text>{bars}{labels}</svg>"""
 open("assets/top-languages.svg","w").write(lang_svg)
 print(stars,commits,prs,issues,top)
